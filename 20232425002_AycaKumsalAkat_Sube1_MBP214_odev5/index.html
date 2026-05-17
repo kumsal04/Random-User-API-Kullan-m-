@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random User API Kullanımı</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <div>
+        <p class="badge">MBP214 Ödev 5</p>
+        <h1>Random User API Kullanımı</h1>
+        <p class="subtitle">Ayca  Kumsal Akat.</p>
+      </div>
+      <button id="refreshBtn" class="primary-btn">Yenile</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="input-group">
+        <label for="searchInput">Arama</label>
+        <input type="text" id="searchInput" placeholder="İsim, soyisim veya ülke ara..." />
+      </div>
+
+      <div class="input-group">
+        <label for="genderSelect">Cinsiyet Seçimi</label>
+        <select id="genderSelect">
+          <option value="all">Tümü</option>
+          <option value="female">Kadın</option>
+          <option value="male">Erkek</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="message" class="message hidden"></section>
+
+    <section class="info-card">
+      <h2>Çekilen Kullanıcılar</h2>
+      <p>Bu bölümde Random User API’den gelen veriler kart yapısı ile listelenmektedir. Bir karta tıklayarak detay bilgilerini görebilirsiniz.</p>
+    </section>
+
+    <section id="userList" class="user-grid"></section>
+
+    <section class="table-section">
+      <h2>Kullanıcı Listesi</h2>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Ad Soyad</th>
+              <th>E-posta</th>
+              <th>Ülke</th>
+              <th>Cinsiyet</th>
+            </tr>
+          </thead>
+          <tbody id="userTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div id="detailModal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal" class="close-btn">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
